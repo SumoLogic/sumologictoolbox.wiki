@@ -13,4 +13,6 @@ SumoToolBox is an opensource GUI utility for using the various Sumo Logic APIs. 
      * Data Sources
 * Automate updates to data source processing rules.
 * Automate provisioning and configuration of new customer orgs (requires SumoLogic Organizations feature)
-     
+* Save query results to CSV (supports result sets larger than 100,000 items, which is the limit in the SumoLogic UI.)
+
+
