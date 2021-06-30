@@ -17,7 +17,7 @@ The most common use case for this tab is copying sources from 1 installed collec
 You can use this tab to copy installed collector sources between orgs as well but it's not a common requirement. 
 Your mileage will vary when attempting to copy hosted sources between orgs as many of them will not work or fail to copy altogether due to API limitations. 
 
-**Note**: Be careful when copying any source that contains passwords/keys, for example a remote Windows Event source contains a password. The API exports this source with the password field redacted. This means that when copying to another collector the copy will succeed but the source will not work until you enter the Sumo Logic UI and re-enter the password. 
+**Note**: Be careful when copying any source that contains passwords/keys. For example a remote Windows Event source contains a password. The API exports this source with the password field redacted. This means that when copying to another collector the copy will succeed but the source will not work until you enter the Sumo Logic UI and re-enter the password. 
 
 
 ***
