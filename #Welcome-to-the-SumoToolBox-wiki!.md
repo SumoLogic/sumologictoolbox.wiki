@@ -1,4 +1,4 @@
-# Welcome to the SumoToolBox wiki!
+![SumoToolBox Logo](https://github.com/SumoLogic/sumologictoolbox/blob/master/data/sumotoolbox_logo_small.png)
 
 SumoToolBox is an opensource GUI utility for using the various Sumo Logic APIs. Some tasks you can perform with SumoToolBox include:
 
