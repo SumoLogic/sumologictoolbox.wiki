@@ -2,7 +2,7 @@
 
 SumoToolBox is an opensource GUI utility for using the various Sumo Logic APIs. Some tasks you can perform with SumoToolBox include:
 
-* Copying/Backing Up/Deleting the following items between SumoLogic Orgs (accounts.)
+### * Copying/Backing Up/Deleting the following items between SumoLogic Orgs (accounts.)
 
      * Dashboards/Searches/Scheduled Searches
      * Users and Roles
@@ -11,8 +11,8 @@ SumoToolBox is an opensource GUI utility for using the various Sumo Logic APIs. 
      * SAML Config
      * CSE Rules/Log Mappings/Custom Insights (accounts with unified API only)
      * Data Sources
-* Automate updates to data source processing rules.
-* Automate provisioning and configuration of new customer orgs (requires SumoLogic Organizations feature)
-* Save query results to CSV (supports result sets larger than 100,000 items, which is the limit in the SumoLogic UI.)
+### * Automate updates to data source processing rules.
+### * Automate provisioning and configuration of new customer orgs (requires SumoLogic Organizations feature)
+### * Save query results to CSV (supports result sets larger than 100,000 items, which is the limit in the SumoLogic UI.)
 
 
