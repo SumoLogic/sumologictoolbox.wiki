@@ -2,7 +2,7 @@
 
 ***
 
-The top portion of the SumoToolBox UI is where you enter and optionally store credentials for the various SumoLogic accounts that you will be managing. This is further subdivided into left and right areas. Being able to specify creds for two different orgs simultaneously (left and right) allows the moving of configuration between these orgs, though some tabs only use the left credentials. 
+The top portion of the SumoToolBox UI is where you enter and optionally store credentials for the various accounts that you will be managing. This is further subdivided into left and right areas. Being able to specify creds for two different orgs simultaneously (left and right) allows the moving of configuration between these orgs, though some tabs only use the left credentials. 
 
 It is possible to use most SumoToolBox features by selecting your SumoLogic deployment from the "region" drop down and entering your API key information temporarily, however you can also save you information in an encrypted credential store on your local hard drive. To do so you must first create an encrypted credential store by clicking the "Create Cred Database" button in the top middle of the screen. This will ask you to select a master password and then the cred store will be enabled. If you exit the SumoToolBox utility you will need to click "Load Cred Database" and re-enter your master password to get access to your saved credentials. 
 
