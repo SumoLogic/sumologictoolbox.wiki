@@ -4,7 +4,7 @@ SumoToolBox is an opensource GUI utility for using the various Sumo Logic APIs. 
 
 ### * Copying/Backing Up/Deleting the following items between SumoLogic Orgs (accounts.)
 
-     *  [Dashboards/Searches/Scheduled Searches](https://github.com/SumoLogic/sumologictoolbox/wiki/Content-Tab)
+     *  [Dashboards/Searches](https://github.com/SumoLogic/sumologictoolbox/wiki/Content-Tab)
      * Users and Roles
      * Connections(Webhooks) and Monitors
      * Field Extraction Rules / Scheduled Views / Partition Configurations (Not partition contents)
