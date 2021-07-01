@@ -2,7 +2,7 @@
 
 SumoToolBox is an opensource GUI utility for using the various Sumo Logic APIs. Some tasks you can perform with SumoToolBox include:
 
-*Copying/Backing Up/Deleting the following items between SumoLogic Orgs (accounts.)
+Copying/Backing Up/Deleting the following items between SumoLogic Orgs (accounts.)
 
 *[Content](wiki/Content-Tab) such as dashboards and searches
 
