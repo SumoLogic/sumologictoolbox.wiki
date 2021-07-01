@@ -42,13 +42,14 @@ Step 4: Define what updates you wish to perform.
 
 Step 5: Review your changes. Twice. No, three times!
 
-     This tab can save you massive amounts of time but it also has the potential to do serious damage. Be sure of the changes you wish to make. Get a second opinion first. Especially when changing source categories. 
+     This tab can save you massive amounts of time but it also has the potential to do serious damage. Be sure of
+     the changes you wish to make. Get a second opinion first. Especially when changing source categories. 
 
 Step 6: Apply Changes. This may be quick or it may take a while. This will also cause the source list to auto refresh when finished, so that might take even longer. 
 
 Step 7: (Options) Oh crap what have I done!!!! Click "Undo"
 
-     The "undo" button should put everything back in the event of catastrophe but it's no reason to get lazy. Stay sharp! 
+     The "undo" button should put everything back in the event of catastrophe.
 
 **NOTE**: The undo buffer is stored in RAM, not on disk. If you exit the program it's gone. You have been warned. 
 
