@@ -9,6 +9,6 @@ If you have a parent org and use the credentials of a parent org user that has t
 1. List child orgs
 2. Create new child orgs
 3. Update existing child orgs with new ingest allocations. 
-4. Cancel Child Orgs with Trial licenses
+4. Cancel child orgs with trial licenses
 
 Note: This tab only uses the left side credentials.
