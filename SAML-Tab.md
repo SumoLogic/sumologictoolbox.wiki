@@ -3,7 +3,7 @@
 ***
 The SAML tab is used to view/backup/restore/copy/delete Sumo Logic configurations. 
 
-NOTE: The copy process will strip the following fields from a SAML config as they are unique to the Sumo Logic org. 
+NOTE: The copy process will strip the following fields from a SAML config as they are unique to each Sumo Logic org and may require per org configuration of your SAML Identity provider.
 
 * SP Initiated Login Path
 * Authentication Request URL
