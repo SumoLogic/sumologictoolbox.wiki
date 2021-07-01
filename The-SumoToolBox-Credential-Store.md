@@ -31,3 +31,51 @@ The region dropdown contains a list of Sumo Logic deployments. Your Sumo Logic o
 correct one to use this tool. There are potentially other regions in the dropdown that don't correspond to your Sumo Logic account. They are as follows:
 
 * FILESYSTEM: - This special region points to your local hard drive(s). Choosing this region allows you to select a folder and "Copy" a backup of the item to you local drive. Alternatively you can "Copy" from the filesystem to Sumo Logic as well. 
+
+
+### Credential Encryption Details:
+    
+    1. Argon2 for main password hashing
+    2. AES 256 (GCM) for encrypt/decrypt of credentials
+    3. PBKDF2HMAC using SHA3_512 to create 256 bit encryption/decryption keys 
+       (500,000 iterations using a 64 byte random salt)
+    4. salts are generated randomly per set of credentials every time they are saved/updated in the database
+
+### Credential DB FAQ:
+
+    Q: I see a flaw in your implementation. Can I send feedback?
+    A: Please do! I have done my utmost to do this in the most secure fashion possible but any constructive 
+       feedback is welcome! Please read the rest of the FAQ first though before sending feedback.
+       You can send feedback to: tmacdonald@sumologic.com
+
+    Q: What is Argon2? I've never heard of it!
+    A: At the time of writing argon2 was the recommended password hashing algoritm by the password hashing 
+       competititon.
+       https://password-hashing.net/ 
+
+    Q: I have my own keystore, can I use that instead?
+    A: Yes! I have attempted to write sumologictoolbox in such a way that you can implement your own version
+       of the CredentialDB class that calls or implements a different keystore. To this end I have done the
+       following:
+
+       1. Sumologictoolbox will pass a username/id as well as a password to the CredentialDB class if one is
+          set in the sumologictoolbox ini file.
+       2. You can turn off the "create/delete cred database" button in sumologictoolbox with the appropriate
+          setting in the sumologictoolbox ini file. This will leave only the load button to be used in 
+          connecting to the external credential store.
+       3. Sumologictoolbox will only activate the "create preset", 'update preset', and 'delete preset' 
+          buttons if the "add_cred", "update_cred", and "delete_cred" methods exist in the CredentialDB class. 
+          This means you can implement a read-only version of this class that authenticates against an 
+          external credential store. I've added comments to each method marking them as "required", "optional",
+          and "internal". You only need to implement the "required" methods for a read-only credential store.
+
+    Q: I looked at your code. Why are you storing the salt in the open? Doesn't that make it worthless?
+    A: The salt is stored in "plain text" with the encrypted data as they must be used for decryption. 
+       This is an accepted practice. For more information on why that is the case I suggest the following 
+       reading:
+       https://crackstation.net/hashing-security.htm
+    
+    Q: Can I turn all of this off? I don't want my users using your/any credential store.
+    A: Yes! You can turn it off in the Sumologictoolbox ini file.
+    
+        
