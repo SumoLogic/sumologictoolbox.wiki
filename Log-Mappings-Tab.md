@@ -5,6 +5,7 @@ The log mappings tab allows you to view/backup/restore/copy/delete CUSTOM log ma
 
 For the log mappings tab to function you must:
 
-Have the Cloud SIEM Enterprise module enabled for your account
-Have an account with a unified API.
+     *Have the Cloud SIEM Enterprise module enabled for your account
+
+     *Have an account with a unified API.
 
