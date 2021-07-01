@@ -5,15 +5,29 @@ SumoToolBox is an opensource GUI utility for using the various Sumo Logic APIs. 
 ### * Copying/Backing Up/Deleting the following items between SumoLogic Orgs (accounts.)
 
 *[Content](wiki/Content-Tab) such as dashboards and searches
+
 *[Users](wiki/Users-Tab) and [Roles](wiki/Roles-Tab)
+
 *[Connections](wiki/Connections-Tab)
+
 *[Monitors](wiki/Monitors-Tab)
+
 *[Field Extraction Rules](wiki/Field-Extraction-Rules-Tab)
+
 *[Scheduled Views](wiki/Scheduled-Views-Tab)
+
 *[Partition Configurations](wiki/Partitions-Tab) (Not partition contents)
-     * SAML Config
-     * CSE Rules/Log Mappings/Custom Insights (accounts with unified API only)
-     * Data Sources
+
+*[SAML Config](wiki/SAML-Tab)
+
+*CSE [Rules](wiki/Rules-Tab)
+
+*CSE [Log Mappings](wiki/Log-Mappings-Tab)
+
+*[Custom Insights](wiki/Custom-Insights-Tab)
+
+*[Data Sources](wiki/Collectors-Tab)
+
 ### * Automate updates to data source processing rules.
 ### * Automate provisioning and configuration of new customer orgs (requires SumoLogic Organizations feature)
 ### * Save query results to CSV (supports result sets larger than 100,000 items, which is the limit in the SumoLogic UI.)
