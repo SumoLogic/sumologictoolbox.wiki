@@ -47,7 +47,7 @@ Step 5: Review your changes. Twice. No, three times!
 
 Step 6: Apply Changes. This may be quick or it may take a while. This will also cause the source list to auto refresh when finished, so that might take even longer. 
 
-Step 7: (Options) Oh crap what have I done!!!! Click "Undo"
+Step 7: (Optional) Oh crap what have I done!!!! Click "Undo"
 
      The "undo" button should put everything back in the event of catastrophe.
 
