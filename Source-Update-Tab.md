@@ -31,11 +31,12 @@ Step 3: Choose an update mode
 
 Step 4: Define what updates you wish to perform.
 
-     * Changing the source category will change to source category for the source but it will not retroactively change the source 
-category on already ingested data. Be careful here as changing source categories will mean that you will need to modify any existing dashboards/searches/monitors/mappings to account for the change. 
+     * Changing the source category will change to source category for the source but it will not retroactively change the source category
+       on already ingested data. Be careful here as changing source categories will mean that you will need to modify any existing 
+       dashboards/searches/monitors/mappings to account for the change. 
      * Adding rules allows you to specify one or more processing rules to add to the targets
-     * Removing rules will present a list of rules present on any targeted sources. You may remove as many rules as you like. You can 
-only specify rules to removed in relative mode. Absolute mode removes all rules by default. 
+     * Removing rules will present a list of rules present on any targeted sources. You may remove as many rules as you like. You can only 
+       specify rules to removed in relative mode. Absolute mode removes all rules by default. 
 
 Step 5: Review your changes. Twice. No, three times!
 
