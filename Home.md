@@ -30,6 +30,8 @@ Copying/Backing Up/Deleting the following items between SumoLogic Orgs (accounts
 
 Automate updates to [data source processing rules](wiki/Source-Update-Tab)
 
+* [Create packages](https://github.com/SumoLogic/sumologictoolbox/wiki/Packages-and-the-Package-Editor) of content and configuration, then [deploy them] across your managed orgs(https://github.com/SumoLogic/sumologictoolbox/wiki/Package-Deploy).
+
 Automate provisioning and configuration of new customer [organizations](wiki/Organizations-Tab) (requires SumoLogic Organizations feature)
 
 Save [search](wiki/Search-Tab) results to CSV (supports result sets larger than 100,000 items, which is the limit in the SumoLogic UI.)
