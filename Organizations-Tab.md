@@ -7,7 +7,7 @@ The Organizations tab is used to provision, configure, and modify "child" organi
 If you have a parent org and use the credentials of a parent org user that has the appropriate role capabilities then you can use this tab to:
 
 1. List child orgs
-2. Create new child orgs
+2. [Create](wiki/Create-Org) new child orgs
 3. Update existing child orgs with new ingest allocations. 
 4. Cancel child orgs with trial licenses
 
