@@ -10,5 +10,7 @@ If you have a parent org and use the credentials of a parent org user that has t
 2. [Create](https://github.com/SumoLogic/sumologictoolbox/wiki/Create-Org) new child orgs
 3. Update existing child orgs with new ingest allocations. 
 4. Cancel child orgs with trial licenses
+5. [Create/Modify Packages](https://github.com/SumoLogic/sumologictoolbox/wiki/Packages-and-the-Package-Editor)
+6. [Deploy Packages](https://github.com/SumoLogic/sumologictoolbox/wiki/Package-Deploy)
 
 Note: This tab only uses the left side credentials.
